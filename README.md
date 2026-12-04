@@ -53,6 +53,8 @@ npm run coverage
 
 Отчет сохраняется в `coverage/lcov.info` и загружается в Qlty при выполнении CI.
 
+Токен Qlty хранится в `.env` локально и в секрете `QLTY_COVERAGE_TOKEN` репозитория для CI. Шаблон переменной находится в `.env.example`.
+
 ## Сборка
 
 ```
