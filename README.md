@@ -4,6 +4,8 @@
 
 Демо: https://notivri.github.io/Industrial-training/
 
+[![Проверка](https://github.com/notivri/Industrial-training/actions/workflows/ci.yml/badge.svg)](https://github.com/notivri/Industrial-training/actions/workflows/ci.yml)
+
 ![Главная страница](docs/screenshot-desktop.png)
 
 ## Возможности
