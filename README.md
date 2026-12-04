@@ -5,6 +5,8 @@
 Демо: https://notivri.github.io/Industrial-training/
 
 [![Проверка](https://github.com/notivri/Industrial-training/actions/workflows/ci.yml/badge.svg)](https://github.com/notivri/Industrial-training/actions/workflows/ci.yml)
+[![Maintainability](https://qlty.sh/gh/notivri/projects/Industrial-training/maintainability.svg)](https://qlty.sh/gh/notivri/projects/Industrial-training)
+[![Code Coverage](https://qlty.sh/gh/notivri/projects/Industrial-training/coverage.svg)](https://qlty.sh/gh/notivri/projects/Industrial-training)
 
 ![Главная страница](docs/screenshot-desktop.png)
 
