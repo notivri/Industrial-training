@@ -43,6 +43,9 @@ export function createTodo(title) {
 }
 
 export function updateTodo(todo) {
+  if (!todo.id) {
+    return Promise.reject(new Error("Todo must have an id"));
+  }
   return runTransaction("readwrite", (store) => store.put(todo));
 }
 
