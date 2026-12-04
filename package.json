@@ -7,9 +7,11 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node --test"
+    "test": "node --test",
+    "coverage": "c8 --all --include=src/**/*.js --reporter=text --reporter=lcov node --test"
   },
   "devDependencies": {
+    "c8": "^12.0.0",
     "vite": "^8.4.1"
   }
 }
